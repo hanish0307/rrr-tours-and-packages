@@ -1,6 +1,6 @@
 // IMPORTANT: Replace this demo number with the company's WhatsApp number.
 // Use country code + number only. Example for India: 919876543210
-const WHATSAPP_NUMBER = "919876543210";
+const WHATSAPP_NUMBER = "919940313063";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
